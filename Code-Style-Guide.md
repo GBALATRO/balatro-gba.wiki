@@ -171,3 +171,18 @@ void thank_programmer(void)
 
 - 120 Column Limit
 To keep diffs reasonable when doing reviews, there can only be 120 columns in a line. It's encouraged to put long comments above code rather than after the semicolon to keep within the column limit.
+
+- When going over the 120 column limit in either function call or declaration, each respective argument/parameter must be in a single line:
+e.g:
+```c
+// BAD
+void cool_function_that_does_a_lot(int var, char* name, fixed target, enum GamerState state, int now_this_is_getting_ridiculous);
+// GOOD
+void cool_function_that_does_a_lot(
+    int var, 
+    char* name, 
+    fixed target, 
+    enum GamerState state, 
+    int now_this_is_getting_ridiculous
+);
+```

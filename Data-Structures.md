@@ -4,7 +4,7 @@
 
 ## Structure
 
-<img width="1200"alt="Listimplementation" src="https://github.com/user-attachments/assets/bf483c45-df1f-4b0e-a127-82461e12a033" />
+<img width="1200" alt="Listimplementation" src="https://github.com/user-attachments/assets/bf483c45-df1f-4b0e-a127-82461e12a033" />
 
 ## Example of Pushing to front and back of list
 

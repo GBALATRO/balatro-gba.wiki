@@ -4,4 +4,8 @@
 
 ## Example of Pushing to front and back of list
 
-<img width="1581" height="1441" alt="List_push_example" src="https://github.com/user-attachments/assets/0a21f5ec-1d6e-4cb3-bc45-1c7e7c972e36" />
+<img width="1000" alt="list_push_example_step_1" src="https://github.com/user-attachments/assets/632b892a-12b9-4bc6-a713-a26b84d3f842" />
+
+<img width="1000" alt="list_push_example_step_2" src="https://github.com/user-attachments/assets/1f1534f8-8bcf-4f5e-9f87-6c1d98eab819" />
+
+<img width="1000" alt="list_push_example_step_3" src="https://github.com/user-attachments/assets/cd693bbd-a563-4891-b43f-1ef2722989ec" />

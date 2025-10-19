@@ -6,6 +6,8 @@ _Consistency is key_
 
 ---
 
+:yellow_circle: This is currently being implemented across the codebase in [this branch](https://github.com/ricfehr3/balatro-gba/tree/feature/cleanup-code-style). There isn't any consistency from this repo, but new code is encouraged to follow this guide. Many of these can be enforced with the testing `.clang-format` file in that repo: [here](https://github.com/ricfehr3/balatro-gba/blob/feature/cleanup-code-style/.clang-format)
+
 # Indentation
 - Use "Allman" style for everything
 - Use 4-spaces, NO TABS

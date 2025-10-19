@@ -13,7 +13,8 @@
 
 ## Structure
 
-![list_structure](https://github.com/user-attachments/assets/a0a78a47-260b-4515-91a4-c70577865b0f)
+![list_structure](https://github.com/user-attachments/assets/0ec1c2b6-f5d1-42dd-be11-b336fbd90d48)
+
 
 ## Example of Pushing to front and back of list
 

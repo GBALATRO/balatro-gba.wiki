@@ -1,7 +1,7 @@
 Welcome to the balatro-gba wiki!
 
 <a href="https://github.com/cellos51/balatro-gba/issues/new?template=bug_report.md">
-  <img src="https://img.shields.io/badge/File_A_Bug_Report-FF2B22?&logo=github" alt="Bug Report" width="500">
+  <img src="https://img.shields.io/badge/File_A_Bug_Report-FF2B22?&logo=github" alt="Bug Report" width="250">
 </a>
 
 # Developers:

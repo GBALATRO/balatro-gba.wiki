@@ -12,7 +12,7 @@ If you are experiencing a problem or have encountered a bug, we encourage you to
 
 ---
 
-# Developers:
+# Info For Developers
 
 [**Code Style**](https://github.com/cellos51/balatro-gba/wiki/Code-Style-Guide)
 

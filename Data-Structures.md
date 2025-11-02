@@ -34,9 +34,6 @@ struct ListNode
     void* data;
 };
 
-/**
- * @brief A doubly-linked list
- */
 typedef struct List
 {
     ListNode* head;

@@ -54,7 +54,7 @@ void thank_programmer(void)
 	- Use snake_case,
 	- Prefer a "verb-noun" naming style
         - Prefer with a '_'
-	- Ex: `_send_bytes()`,`_clean_cache()`
+	- Ex: `s_send_bytes()`,`s_clean_cache()`
 
 # Types
 - Structs:

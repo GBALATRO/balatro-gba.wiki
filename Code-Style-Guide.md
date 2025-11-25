@@ -202,7 +202,7 @@ void s_cool_function()
 }
 ```
 
-- When declaring a function with no parameters, insert a `void` instead. This helps the compiler catch "unspecified paramters". See: https://stackoverflow.com/questions/18376783/fvoid-meaning-no-parameters-in-c11-or-c
+- When declaring a function with no parameters, insert a `void` instead. This helps the compiler catch "unspecified parameters". See: https://stackoverflow.com/questions/18376783/fvoid-meaning-no-parameters-in-c11-or-c
 ```c
 // You only have to do so in the declaration
 void s_foo_bar(void);

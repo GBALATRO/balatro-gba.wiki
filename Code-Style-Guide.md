@@ -53,7 +53,7 @@ void thank_programmer(void)
 - Static (private) functions:
 	- Use snake_case,
 	- Prefer a "verb-noun" naming style
-        - Prefer with a '_'
+        - When it makes sense stylistically, prefix with s 's_'.
 	- Ex: `s_send_bytes()`,`s_clean_cache()`
 
 # Types

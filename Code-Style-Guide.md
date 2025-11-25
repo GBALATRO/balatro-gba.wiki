@@ -189,3 +189,32 @@ void cool_function_that_does_a_lot(
     int now_this_is_getting_ridiculous
 );
 ```
+
+- For all **file-scoped static functions** declare functions separately at the top of the file. This is preferred so functions don't become dependent on where `static` functions are defined, and it provides a _table of contents_ for the file.
+```c
+void s_cool_function(void);
+
+...
+
+void s_cool_function()
+{
+    printf("Thanks for being cool\n");
+}
+```
+
+- When declaring a function with no parameters, insert a `void` instead. This helps the compiler catch "unspecified paramters". See: https://stackoverflow.com/questions/18376783/fvoid-meaning-no-parameters-in-c11-or-c
+```c
+// You only have to do so in the declaration
+void s_foo_bar(void);
+
+...
+
+// though you can do it when defining the function, this would be okay:
+// s_foo_bar(void)
+// But let's not get too specific this is also fine so long as the declaration has that void
+void s_foo_bar() 
+{
+  ...
+}
+
+```

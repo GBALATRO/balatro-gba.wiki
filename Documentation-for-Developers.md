@@ -8,4 +8,8 @@ Outside of this Wiki, developers can build documentation with [**Doxygen**](http
   - This should output an html project under `doc/html`. 
 
 # Opening HTML Docs
-The html pages are all static, so you should be able to just click on it and it will open in your default browser. Otherwise, you can copy-and-paste the full file path into the browser in the format: `file://.../balatro-gba/doc/html/index.html`. Lastly, you can host an http server: `py
+The html pages are all static, so you should be able to just click on it and it will open in your default browser. Otherwise, you can copy-and-paste the full file path into the browser in the format: `file://.../balatro-gba/doc/html/index.html`. Lastly, if you want to host an http server, e.g. `cd path/to/doc/html && python3 -m http.server`.
+
+# Note
+Only functions/macros/variables exposed in header files should have documentation with doxygen. In the `c` files, just make it make sense. 
+We require all PRs to include documentation in Doxygen format if modifying existing functionality, or making new functions.  

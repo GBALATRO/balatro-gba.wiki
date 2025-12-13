@@ -35,7 +35,7 @@ Existing font PNG images are provided by libtonc are available from it's reposit
 
 - https://github.com/gbadev-org/libtonc/tree/master/src/font
 
-Our font uses and is based on the `sys8` font, so mileage may vary for others.  
+Our font is based on the `sys8` font, so mileage may vary for others.  
 
 # Loading an existing font
 

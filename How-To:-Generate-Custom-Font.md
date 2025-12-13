@@ -49,7 +49,7 @@ _Sys8 font loaded into usenti_
 
 To export:
 
-1. Navigate to **Tools->Export_Font** to bring up the **Font export** window.
+1. Navigate to **Tools->Export Font** to bring up the **Font export** window.
 
 2. In the **Font export** window make sure the highlighted settings are correct:
 

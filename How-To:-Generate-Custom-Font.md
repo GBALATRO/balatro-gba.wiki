@@ -39,7 +39,7 @@ Our font is based on the `sys8` font, so mileage may vary for others.
 
 # Loading an existing font
 
-Once you have an image of a font, open it into usenti by navigating to: **File->Open**, and selecting the file:
+Once you have an image of a font, open it in usenti by navigating to: **File->Open**, and selecting the file:
 
 <img width="582" height="283" alt="image" src="https://github.com/user-attachments/assets/25d87cb9-8bdd-4e34-8a8f-c5c5d31aa917" />
 

@@ -56,3 +56,40 @@ To export:
 <img width="498" height="292" alt="image" src="https://github.com/user-attachments/assets/3046b75e-d9ff-4ec2-8753-968a35f93dab" />
 
 _Font export window_
+
+This will output a `.s` assembly file.
+
+# Testing In Game
+
+If placing directly in the `source` directory of the project, the Makefile will automatically include the `.s` file  
+
+The output `.s` file will contain two important variables:
+
+- `.global <filename>Font`
+- `.global <filename>Glyphs`
+
+Where **<filename>** is the `.s` file name, e.g. `cool.s` -> `.global coolFont`.
+
+To load these into the game in the `main.c` file add/adjust externs to these variables:
+
+```c
+extern const TFont coolFont;
+extern const unsigned int coolGlyphs[192];
+```
+
+Then initialize with:
+
+```c
+void init()
+{
+    ...
+    tte_init_se(0, BG_CBB(TTE_CBB) | BG_SBB(TTE_SBB), 0, CLR_WHITE, TTE_BIT_UNPACK_OFFSET, &coolFont, NULL);
+    ...
+```
+
+Then build, compile, and run!
+
+<img width="898" height="709" alt="image" src="https://github.com/user-attachments/assets/59da2d1b-2460-4c60-a557-69efb2df05df" />
+
+_Custom font example_
+

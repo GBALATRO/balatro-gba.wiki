@@ -28,3 +28,31 @@ On linux you can run usenti with **wine** but it needs to be customized with **w
 You should be greeted with the gui.
 
 </details>
+
+# Obtaining an existing font
+
+Existing font PNG images are provided by libtonc are available from it's repository under `src/font`
+
+- https://github.com/gbadev-org/libtonc/tree/master/src/font
+
+Our font uses and is based on the `sys8` font, so mileage may vary for others.  
+
+# Loading an existing font
+
+Once you have an image of a font, it into usenti by navigating to: **File->Open**, and selecting the file:
+
+<img width="582" height="283" alt="image" src="https://github.com/user-attachments/assets/25d87cb9-8bdd-4e34-8a8f-c5c5d31aa917" />
+
+_Sys8 font loaded into usenti_
+
+# Exporting Font
+
+To export:
+
+1. Navigate to **Tools->Export_Font** to bring up the **Font export** window.
+
+2. In the **Font export** window make sure the highlighted settings are correct:
+
+<img width="498" height="292" alt="image" src="https://github.com/user-attachments/assets/3046b75e-d9ff-4ec2-8753-968a35f93dab" />
+
+_Font export window_

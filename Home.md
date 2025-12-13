@@ -17,3 +17,5 @@ If you are experiencing a problem or have encountered a bug, we encourage you to
 [**Code Style**](https://github.com/cellos51/balatro-gba/wiki/Code-Style-Guide)
 
 [**Data Structures**](https://github.com/cellos51/balatro-gba/wiki/Data-Structures)
+
+[**Documentation for Developers**](https://github.com/GBALATRO/balatro-gba/wiki/Documentation-for-Developers)

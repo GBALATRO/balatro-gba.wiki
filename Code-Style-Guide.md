@@ -28,8 +28,7 @@ void thank_programmer(void)
 	- Ex: `g_game_state`, `g_lookup_table`
 - Static file-scoped variables (`static vars` at the top of a implementation file):
 	- Use `snake_case`
-	- Prefix with an underscore `_` 
-	- Ex: `_counter`,`_deadline_timer`
+	- Ex: `counter`,`deadline_timer`
 - Static function-scoped variables:
 	- Use `snake_case`
 	- Prefix with `s_` 

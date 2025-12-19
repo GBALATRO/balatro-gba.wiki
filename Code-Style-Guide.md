@@ -2,15 +2,9 @@ _Consistency is key_
 
 ---
 
-:construction: Under construction
-
----
-
-:yellow_circle: This is currently being implemented across the codebase in [this branch](https://github.com/ricfehr3/balatro-gba/tree/feature/cleanup-code-style). There isn't any consistency from this repo, but new code is encouraged to follow this guide. Many of these can be enforced with the testing `.clang-format` file in that repo: [here](https://github.com/ricfehr3/balatro-gba/blob/feature/cleanup-code-style/.clang-format)
-
 # Indentation
 - Use "Allman" style for everything
-- Use 4-spaces, NO TABS
+- Use 4-spaces, **NO TABS**
 ```c
 void thank_programmer(void)
 {
@@ -19,23 +13,25 @@ void thank_programmer(void)
 ```
 
 # Variables
-- Local variables (Within functions):
-	- Use `snake_case`
-	- Ex: `foo_bar_rulez`, `cool_local_var`
-- Global variables (Variables declared in headers with `extern`):
-	- Use `snake_case` 
-	- Prefix with `g_` to avoid collisions
-	- Ex: `g_game_state`, `g_lookup_table`
-- Static file-scoped variables (`static vars` at the top of a implementation file):
-	- Use `snake_case`
-	- Ex: `counter`,`deadline_timer`
-- Static function-scoped variables:
-	- Use `snake_case`
-	- Prefix with `s_` 
-	- Ex: `s_counter`,`s_registry`
-- Constants/ `#define` macros:
-	- All caps with underscores.
-	- Ex: `MAX_BUFFER_SIZE`,`DEFAULT_X_VAL`
+## Local variables (Within functions):
+- Use `snake_case`
+- Ex: `foo_bar_rulez`, `cool_local_var`
+## Global variables (Variables declared in headers with `extern`):
+- Use `snake_case` 
+- Prefix with `g_` to avoid collisions
+- Ex: `g_game_state`, `g_lookup_table`
+## Static file-scoped variables (`static vars` at the top of a implementation file):
+- Use `snake_case`
+- Ex: `counter`,`deadline_timer`
+## Static function-scoped variables:
+- Use `snake_case`
+- Prefix with `s_` 
+- Ex: `s_counter`,`s_registry`
+## Constants/ `#define` macros:
+- All caps with underscores.
+- Ex: `MAX_BUFFER_SIZE`,`DEFAULT_X_VAL`
+
+## Best practices for variables
 - Use clear names outside of local variables: `a` and `tmp` should never be used outside of a snippet in a function, for example.
 - When sensible, prefix pointers with `p_`. For example, you should always do it when making a pointer from a variable in the same function:
 
@@ -45,22 +41,22 @@ void thank_programmer(void)
 > ```
 
 # Functions
-- General functions:
-	- Use `snake_case`
-	- Prefer a "verb-noun" naming style
-	- Ex: `init_device()`,`read_header()`
-- Static (private) functions:
-	- Use snake_case,
-	- Prefer a "verb-noun" naming style
-        - When it makes sense stylistically, prefix with s 's_'.
-	- Ex: `s_send_bytes()`,`s_clean_cache()`
+## General functions:
+- Use `snake_case`
+- Prefer a "verb-noun" naming style
+- Ex: `init_device()`,`read_header()`
+## Static (private) functions:
+- Use snake_case,
+- Prefer a "verb-noun" naming style
+- When it makes sense stylistically, prefix with s 's_'.
+- Ex: `s_send_bytes()`,`s_clean_cache()`
 
 # Types
-- Structs:
-	- Struct names use `PascalCase`
-	- Struct members use `camel_case`
-	- Use `typedef` declaration
-	- Ex:
+## Structs:
+- Struct names use `PascalCase`
+- Struct members use `camel_case`
+- Use `typedef` declaration
+- Ex:
 > ```c
 > typedef struct 
 > {
@@ -78,12 +74,12 @@ void thank_programmer(void)
 >} ComplexStruct;
 > ```
 
-- Enum:
-	- Enum names use `PascalCase`
-	- Do not use `typedef` declaration
-	- Members must have format `<ENUM_TYPE>_<VAL>`
-	- Last member must be `<ENUM_TYPE>_MAX`
-	- Ex:
+## Enum:
+- Enum names use `PascalCase`
+- Do not use `typedef` declaration
+- Members must have format `<ENUM_TYPE>_<VAL>`
+- Last member must be `<ENUM_TYPE>_MAX`
+- Ex:
 > ```c
 > enum SpriteType 
 > {
@@ -102,11 +98,11 @@ void thank_programmer(void)
 > };
 > ```
 
-- Unions:
-	- Union names use `PascalCase`
-	- Struct members use `camel_case`
-	- Do not use `typedef` declaration
-	- Ex:
+## Unions:
+- Union names use `PascalCase`
+- Struct members use `camel_case`
+- Do not use `typedef` declaration
+- Ex:
 > ```c
 > union MessageData
 > {
@@ -138,10 +134,12 @@ void thank_programmer(void)
 > // myfile.h
 > int get_score(void);
 > void set_score(int score); 
+> ```
+> ```c
 > // myfile.c
-> static int _score;
-> int get_score(void) { return _score; }
-> void set_score(int score) { _score = score; }
+> static int local_score;
+> int get_score(void) { return local_score; }
+> void set_score(int score) { local_score = score; }
 > ```
 
 - Specify no function parameters with `(void)`
@@ -171,10 +169,10 @@ void thank_programmer(void)
 > 8. static function implementations
 > ```
 
-- 120 Column Limit
+- 100 Column Limit
 To keep diffs reasonable when doing reviews, there can only be 120 columns in a line. It's encouraged to put long comments above code rather than after the semicolon to keep within the column limit.
 
-- When going over the 120 column limit in either function call or declaration, each respective argument/parameter must be in a single line:
+- When going over the 100 column limit in either function call or declaration, each respective argument/parameter must be in a single line:
 e.g:
 ```c
 // BAD
@@ -191,11 +189,11 @@ void cool_function_that_does_a_lot(
 
 - For all **file-scoped static functions** declare functions separately at the top of the file. This is preferred so functions don't become dependent on where `static` functions are defined, and it provides a _table of contents_ for the file.
 ```c
-void s_cool_function(void);
+static void s_cool_function(void);
 
 ...
 
-void s_cool_function()
+static void s_cool_function()
 {
     printf("Thanks for being cool\n");
 }

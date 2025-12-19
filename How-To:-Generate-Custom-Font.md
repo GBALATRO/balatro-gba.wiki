@@ -1,4 +1,6 @@
-**NOTE**: We use a [custom script](https://github.com/GBALATRO/balatro-gba/blob/main/scripts/generate_font.py) to generate font. However, this guide is applicable outside of this project, so it will be left up.
+:yellow_circle: **NOTE**: We use a [custom script](https://github.com/GBALATRO/balatro-gba/blob/main/scripts/generate_font.py) to generate font. However, this guide is applicable outside of this project, so it will be left up.
+
+---
 
 Usenti is used to export a png as a readable font for tonc's text engine: 
 

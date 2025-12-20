@@ -170,7 +170,7 @@ void thank_programmer(void)
 > ```
 
 - 100 Column Limit
-To keep diffs reasonable when doing reviews, there can only be 120 columns in a line. It's encouraged to put long comments above code rather than after the semicolon to keep within the column limit.
+To keep diffs reasonable when doing reviews, there can only be 100 columns in a line. It's encouraged to put long comments above code rather than after the semicolon to keep within the column limit.
 
 - When going over the 100 column limit in either function call or declaration, each respective argument/parameter must be in a single line:
 e.g:
@@ -185,6 +185,12 @@ void cool_function_that_does_a_lot(
     enum GamerState state, 
     int now_this_is_getting_ridiculous
 );
+```
+
+Vertical rulers in the editor are recommended to help keep this limit in mind.
+VSCode has the following setting for that
+```
+"editor.rulers": [100]
 ```
 
 - For all **file-scoped static functions** declare functions separately at the top of the file. This is preferred so functions don't become dependent on where `static` functions are defined, and it provides a _table of contents_ for the file.

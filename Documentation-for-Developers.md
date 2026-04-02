@@ -1,5 +1,7 @@
 Outside of this Wiki, developers can build documentation with [**Doxygen**](https://www.doxygen.nl/) to get fine-grained documentation on individual files and functions.
 
+**Note**: The docs built from main are hosted [here](https://gbalatro.github.io/balatro-gba).
+
 # Installing Doxygen
 - Follow the [official page](https://www.doxygen.nl/manual/install.html) for instructions to install Doxygen to suit your needs.
 

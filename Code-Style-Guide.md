@@ -221,3 +221,15 @@ void s_foo_bar()
 }
 
 ```
+
+- Prefer explicit declarations
+  - **Avoid the use of `auto`**, it will compile and run with `auto`, but strong types are preferred for visibility. 
+  - **Always set default values**, never assume values:
+> ```c
+> // BAD
+> bool first, second;
+> bool first, second = 0;
+> // GOOD
+> bool first = 0;
+> bool second = 0;
+> ```
